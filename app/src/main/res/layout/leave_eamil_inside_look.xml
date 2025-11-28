@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:id="@+id/rl2"
+        android:layout_width="@dimen/_290sdp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/roundcorner"
+        android:backgroundTint="@color/primaryLight"
+        android:clipToPadding="false"
+        android:elevation="4dp"
+        android:padding="@dimen/_12sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.529"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteY="16dp">
+
+        <!-- Title of the Leave -->
+        <TextView
+            android:id="@+id/tv_leave_title2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15 Days"
+            android:textColor="@color/primaryDark"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_below="@id/tv_leave_description2"
+            android:text="status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Leave Dates -->
+        <TextView
+            android:id="@+id/name_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_leave_title2"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:text="Name "
+            android:textColor="@color/primaryMedium"
+            android:textSize="14sp" />
+
+        <!-- Leave Description -->
+        <TextView
+            android:id="@+id/tv_leave_description2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/name_text"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:text="Lorem ipsum neboligt benyda diapagst rosm al. Pepullig vabenat."
+            android:textColor="@color/primaryMedium"
+            android:textSize="14sp" />
+
+        <!-- Approval Status -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"/>
+
+    </RelativeLayout>
+
+</RelativeLayout>

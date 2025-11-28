@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MentorHomeFragment">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:id="@+id/userLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_15sdp">
+
+            <TextView
+                android:id="@+id/hi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:text="Hi, "
+                android:textSize="30sp" />
+
+            <TextView
+                android:id="@+id/name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/hi"
+                android:text="Mohit"
+                android:textSize="30sp" />
+
+            <ImageView
+                android:id="@+id/user"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:src="@drawable/user" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl1"
+            android:layout_width="@dimen/_290sdp"
+            android:layout_height="@dimen/_250sdp"
+            android:layout_below="@id/userLayout"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:background="@drawable/noticeboard">
+
+            <TextView
+                android:id="@+id/tv1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="@dimen/_12sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="Noticeboard"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:id="@+id/newNotice"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="25dp"
+                android:background="@drawable/edit_text" />
+
+            <View
+                android:id="@+id/line"
+                android:layout_width="@dimen/_270sdp"
+                android:layout_height="1dp"
+                android:layout_below="@id/tv1"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@color/primaryDark" />
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/line">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/primaryLight" />
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/rl1">
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/leavingAnim"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_200sdp"
+                android:layout_marginTop="-15dp"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                app:lottie_rawRes="@raw/leaving2"
+                app:lottie_speed="1" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/applyLeave"
+                android:layout_width="375dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/leavingAnim"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="-8dp"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/applyleave"
+                android:backgroundTint="@color/primaryMedium"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="Apply Leave"
+                android:textAppearance="@color/white"
+                android:textColor="@color/white"
+                android:textSize="16.5sp"
+                android:visibility="gone" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/logout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/leavingAnim"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginTop="-8dp"
+                android:layout_marginRight="@dimen/_10sdp"
+                android:layout_marginBottom="15dp"
+                android:background="@drawable/applyleave"
+                android:backgroundTint="@color/primaryMedium"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
+                android:text="Mentor Logout"
+                android:textAppearance="@color/white"
+                android:textColor="@color/white"
+                android:textSize="16.5sp"
+                android:visibility="visible" />
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</FrameLayout>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DashboardActivity">
+
+    <RelativeLayout
+        android:id="@+id/userLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_15sdp">
+
+        <TextView
+            android:id="@+id/hi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="Hi, "
+            android:textSize="30sp" />
+
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_toRightOf="@id/hi"
+            android:text="Mohit"
+            android:textSize="30sp" />
+
+        <ImageView
+            android:id="@+id/user"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:src="@drawable/user" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rl1"
+        android:layout_width="@dimen/_290sdp"
+        android:layout_height="@dimen/_220sdp"
+        android:layout_below="@id/userLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:background="@drawable/noticeboard">
+
+        <TextView
+            android:id="@+id/tv1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_12sdp"
+            android:layout_marginTop="@dimen/_6sdp"
+            android:text="Noticeboard"
+            android:textSize="15sp" />
+
+        <View
+            android:layout_width="@dimen/_270sdp"
+            android:layout_height="1dp"
+            android:layout_below="@id/tv1"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:background="@color/primaryDark" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_190sdp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginBottom="@dimen/_3sdp"
+            android:scrollbars="none">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <RelativeLayout
+                    android:id="@+id/s1"
+                    android:layout_width="@dimen/_270sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_4sdp"
+                    android:background="@drawable/notice">
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/s2"
+                    android:layout_width="@dimen/_270sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_below="@id/s1"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_6sdp"
+                    android:background="@drawable/notice">
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/s3"
+                    android:layout_width="@dimen/_270sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_below="@id/s2"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_6sdp"
+                    android:background="@drawable/notice">
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/s4"
+                    android:layout_width="@dimen/_270sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_below="@id/s3"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_6sdp"
+                    android:background="@drawable/notice">
+
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/s5"
+                    android:layout_width="@dimen/_270sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_below="@id/s4"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="@dimen/_6sdp"
+                    android:background="@drawable/notice">
+
+
+                </RelativeLayout>
+
+            </RelativeLayout>
+
+        </ScrollView>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/rl2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/rl1"
+        android:layout_marginTop="@dimen/_20sdp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/applyLeave"
+            android:layout_width="375dp"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/applyleave"
+            android:backgroundTint="@color/primaryMedium"
+            android:text="Apply Leave"
+            android:textAppearance="@color/white"
+            android:textColor="@color/white"
+            android:textSize="16.5sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/complaints"
+            android:layout_width="375dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/applyLeave"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/applyleave"
+            android:backgroundTint="@color/primaryMedium"
+            android:text="Complaints"
+            android:textAppearance="@color/white"
+            android:textColor="@color/white"
+            android:textSize="16.5sp" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

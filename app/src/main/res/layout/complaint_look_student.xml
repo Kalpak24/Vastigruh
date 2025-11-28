@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/rl1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/roundcorner"
+        android:backgroundTint="@color/primaryLight"
+        android:elevation="@dimen/_3sdp"
+        android:padding="@dimen/_9sdp">
+
+
+        <TextView
+            android:id="@+id/tv_complaint_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:text="Student Name"
+            android:textColor="@color/primaryDark"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Timestamp -->
+        <TextView
+            android:id="@+id/tv_complaint_timestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/tv_complaint_title"
+            android:layout_alignParentEnd="true"
+            android:text="2 hrs ago"
+            android:textColor="@color/primaryMedium"
+            android:textSize="12sp" />
+
+        <!-- Complaint Reason -->
+        <TextView
+            android:id="@+id/tv_complaint_reason"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_complaint_title"
+            android:layout_alignStart="@id/tv_complaint_title"
+            android:layout_marginTop="@dimen/_3sdp"
+            android:layout_marginEnd="@dimen/_6sdp"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+            android:textColor="@color/primaryMedium"
+            android:textSize="14sp" />
+
+    </RelativeLayout>
+
+</FrameLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#d50000</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+
+    <color name="Black">#000000</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="gray_400">#85E1DFDF</color>
+    <color name="gray_600">#5B5B5B</color>
+
+<!--    <color name="yellow">#FFC107</color> &lt;!&ndash; Pending &ndash;&gt;-->
+<!--    <color name="green">#4CAF50</color>  &lt;!&ndash; Accepted &ndash;&gt;-->
+<!--    <color name="red">#F44336</color>    &lt;!&ndash; Rejected &ndash;&gt;-->
+    <color name="gray">#9E9E9E</color>   <!-- Default -->
+
+    <color name="colorPressed">#FF0000</color> <!-- Red when pressed -->
+    <color name="colorFocused">#00FF00</color> <!-- Green when focused -->
+    <color name="colorDefault">#0000FF</color> <!-- Blue as default faf4eb-->
+    <color name="transparent">#00FFFFFF</color>
+    <color name="primaryLight">#e3ded6</color>
+    <color name="primaryMedium">#7b6253</color>
+    <color name="primaryMedium2">#9E8473</color>
+    <color name="primaryDark">#482411</color>
+
+    <color name="green">#479f76</color>
+    <color name="yellow">#fd9942</color>
+    <color name="red">#dc3545</color>
+
+</resources>

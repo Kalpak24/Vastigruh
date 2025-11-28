@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home"
+        android:enabled="true"
+        android:icon="@drawable/baseline_home_24"
+        android:title="@string/home"/>
+    <item
+        android:id="@+id/status"
+        android:enabled="true"
+        android:icon="@drawable/baseline_leave_24"
+        android:title="@string/status"/>
+    <item
+        android:id="@+id/complaint"
+        android:enabled="true"
+        android:icon="@drawable/baseline_complaint_24"
+        android:title="@string/complaint"/>
+    <item
+        android:id="@+id/profile"
+        android:enabled="true"
+        android:icon="@drawable/baseline_person_24"
+        android:title="@string/profile"/>
+</menu>

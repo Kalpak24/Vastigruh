@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".StudentProfileEditActivity">
+
+    <View
+        android:id="@+id/header_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_69sdp"
+        android:background="@color/primaryDark"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/rl1"
+        android:layout_width="@dimen/_77sdp"
+        android:layout_height="@dimen/_77sdp"
+        android:layout_below="@id/header_background"
+        app:cardBackgroundColor="@color/gray"
+        app:cardCornerRadius="55dp"
+        app:cardElevation="10dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="@dimen/_minus39sdp">
+
+        <ImageView
+            android:id="@+id/profile_image"
+            android:layout_width="@dimen/_54sdp"
+            android:layout_height="@dimen/_54sdp"
+            android:src="@drawable/baseline_person_add_24"
+            android:layout_gravity="center"/>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <RelativeLayout
+        android:id="@+id/rl2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/rl1"
+        android:background="@color/white">
+
+        <!--        Full Name-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/full_name_value"
+            android:layout_width="@dimen/_254sdp"
+            android:layout_height="@dimen/_57sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_8sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_centerHorizontal="true"
+            android:hint="Full Name"
+            app:boxBackgroundColor="@color/primaryLight"
+            app:boxCornerRadiusBottomEnd="@dimen/_15sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_15sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_15sdp"
+            app:boxCornerRadiusTopStart="@dimen/_15sdp"
+            app:boxStrokeColor="@color/primaryDark"
+            app:boxStrokeWidth="@dimen/_2sdp"
+            app:hintTextColor="@color/primaryDark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_full_name"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_6sdp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--        Email-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/email_value"
+            android:layout_width="@dimen/_254sdp"
+            android:layout_height="@dimen/_57sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/full_name_value"
+            android:hint="Email"
+            app:boxBackgroundColor="@color/primaryLight"
+            app:boxCornerRadiusBottomEnd="@dimen/_15sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_15sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_15sdp"
+            app:boxCornerRadiusTopStart="@dimen/_15sdp"
+            app:boxStrokeColor="@color/primaryDark"
+            app:boxStrokeWidth="@dimen/_2sdp"
+            app:hintTextColor="@color/primaryDark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:editable="false"
+                android:id="@+id/input_email"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_6sdp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--        Roll No.-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/roll_no_value"
+            android:layout_width="@dimen/_254sdp"
+            android:layout_height="@dimen/_57sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/email_value"
+            android:hint="Roll No."
+            app:boxBackgroundColor="@color/primaryLight"
+            app:boxCornerRadiusBottomEnd="@dimen/_15sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_15sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_15sdp"
+            app:boxCornerRadiusTopStart="@dimen/_15sdp"
+            app:boxStrokeColor="@color/primaryDark"
+            app:boxStrokeWidth="@dimen/_2sdp"
+            app:hintTextColor="@color/primaryDark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_roll_no"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_6sdp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--        Room No.-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/room_no_value"
+            android:layout_width="@dimen/_254sdp"
+            android:layout_height="@dimen/_57sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/roll_no_value"
+            android:hint="Room No."
+            app:boxBackgroundColor="@color/primaryLight"
+            app:boxCornerRadiusBottomEnd="@dimen/_15sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_15sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_15sdp"
+            app:boxCornerRadiusTopStart="@dimen/_15sdp"
+            app:boxStrokeColor="@color/primaryDark"
+            app:boxStrokeWidth="@dimen/_2sdp"
+            app:hintTextColor="@color/primaryDark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_room_no"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_6sdp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--        Phone No.-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/phone_no_value"
+            android:layout_width="@dimen/_254sdp"
+            android:layout_height="@dimen/_57sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/room_no_value"
+            android:hint="Phone No."
+            app:boxBackgroundColor="@color/primaryLight"
+            app:boxCornerRadiusBottomEnd="@dimen/_15sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_15sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_15sdp"
+            app:boxCornerRadiusTopStart="@dimen/_15sdp"
+            app:boxStrokeColor="@color/primaryDark"
+            app:boxStrokeWidth="@dimen/_2sdp"
+            app:hintTextColor="@color/primaryDark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_phone_no"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_6sdp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!--        Parent Phone No.-->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/parent_no_value"
+            android:layout_width="@dimen/_254sdp"
+            android:layout_height="@dimen/_57sdp"
+            android:layout_gravity="center"
+            android:layout_marginStart="@dimen/_15sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_15sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/phone_no_value"
+            android:hint="Parent Phone No."
+            app:boxBackgroundColor="@color/primaryLight"
+            app:boxCornerRadiusBottomEnd="@dimen/_15sdp"
+            app:boxCornerRadiusBottomStart="@dimen/_15sdp"
+            app:boxCornerRadiusTopEnd="@dimen/_15sdp"
+            app:boxCornerRadiusTopStart="@dimen/_15sdp"
+            app:boxStrokeColor="@color/primaryDark"
+            app:boxStrokeWidth="@dimen/_2sdp"
+            app:hintTextColor="@color/primaryDark">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/input_parent_no"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_6sdp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </RelativeLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/saveChanges"
+        android:layout_width="@dimen/_254sdp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:backgroundTint="@color/primaryDark"
+        android:layout_alignParentBottom="true"
+        app:icon="@drawable/baseline_save_24"
+        app:iconGravity="textStart"
+        android:text="Save Changes"
+        android:textSize="16sp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp"
+        android:layout_marginBottom="@dimen/_5sdp"/>
+
+</RelativeLayout>

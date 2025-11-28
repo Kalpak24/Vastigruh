@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ComplaintActivity">
+
+    <ScrollView
+        android:layout_width="@dimen/_300sdp"
+        android:layout_height="match_parent"
+        android:layout_centerHorizontal="true"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/rl1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title"
+                    android:layout_alignStart="@id/tv_complaint_title"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl1"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image2"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title2"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title2"
+                    android:layout_alignStart="@id/tv_complaint_title2"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl2"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image3"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title3"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title3"
+                    android:layout_alignStart="@id/tv_complaint_title3"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl3"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image4"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title4"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title4"
+                    android:layout_alignStart="@id/tv_complaint_title4"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl4"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image5"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title5"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title5"
+                    android:layout_alignStart="@id/tv_complaint_title5"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl5"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image6"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title6"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title6"
+                    android:layout_alignStart="@id/tv_complaint_title6"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl6"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image7"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title7"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title7"
+                    android:layout_alignStart="@id/tv_complaint_title7"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/rl8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/rl7"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:background="@drawable/roundcorner"
+                android:backgroundTint="@color/primaryLight"
+                android:elevation="@dimen/_3sdp"
+                android:padding="@dimen/_9sdp">
+
+                <!-- Complaint Image -->
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/iv_complaint_image8"-->
+                <!--                    android:layout_width="@dimen/_62sdp"-->
+                <!--                    android:layout_height="@dimen/_62sdp"-->
+                <!--                    android:layout_alignParentStart="true"-->
+                <!--                    android:layout_marginStart="@dimen/_1sdp"-->
+                <!--                    android:layout_marginEnd="@dimen/_9sdp"-->
+                <!--                    android:background="@android:color/darker_gray"-->
+                <!--                    android:contentDescription="Complaint Image"-->
+                <!--                    android:scaleType="centerCrop" />-->
+
+                <!-- Student Name -->
+                <TextView
+                    android:id="@+id/tv_complaint_title8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:text="Student Name"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <!-- Timestamp -->
+                <TextView
+                    android:id="@+id/tv_complaint_timestamp8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/tv_complaint_title8"
+                    android:layout_alignParentEnd="true"
+                    android:text="2 hrs ago"
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="12sp" />
+
+                <!-- Complaint Reason -->
+                <TextView
+                    android:id="@+id/tv_complaint_reason8"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/tv_complaint_title8"
+                    android:layout_alignStart="@id/tv_complaint_title8"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_marginEnd="@dimen/_6sdp"
+                    android:ellipsize="end"
+                    android:maxLines="3"
+                    android:text="Complaint reason goes here. The text should wrap properly and adjust within the available space."
+                    android:textColor="@color/primaryMedium"
+                    android:textSize="14sp" />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <RelativeLayout
+        android:layout_width="@dimen/_45sdp"
+        android:layout_height="@dimen/_45sdp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:background="@drawable/circlecorner"
+        android:backgroundTint="@color/primaryDark"
+        android:elevation="@dimen/_12sdp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/registerComplaint"
+            android:layout_width="@dimen/_45sdp"
+            android:layout_height="@dimen/_45sdp"
+            android:background="@drawable/baseline_add_24"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

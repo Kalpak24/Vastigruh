@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:id="@+id/main"
+    android:layout_height="match_parent"
+    tools:context=".AdminComplaintDetailsActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#F5F5F5">
+
+            <!-- Image Preview -->
+            <HorizontalScrollView
+                android:id="@+id/scroll_image_preview"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_300sdp"
+                android:layout_below="@id/backButton"
+                android:layout_centerHorizontal="true"
+                android:scrollbars="none">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <RelativeLayout
+                        android:id="@+id/rl1"
+                        android:layout_width="@dimen/_280sdp"
+                        android:layout_height="@dimen/_300sdp"
+                        android:layout_marginStart="@dimen/_5sdp"
+                        android:background="@drawable/roundcorner"
+                        android:backgroundTint="@color/gray_600">
+
+                        <ImageView
+                            android:id="@+id/image1"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:layout_width="@dimen/_15sdp"
+                            android:layout_height="@dimen/_15sdp"
+                            android:layout_alignParentTop="true"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginEnd="@dimen/_2sdp"
+                            android:background="@drawable/baseline_cancel_24"
+                            android:visibility="invisible" />
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/rl2"
+                        android:layout_width="@dimen/_280sdp"
+                        android:layout_height="@dimen/_300sdp"
+                        android:layout_marginStart="@dimen/_5sdp"
+                        android:layout_toEndOf="@id/rl1"
+                        android:background="@drawable/roundcorner"
+                        android:backgroundTint="@color/gray_600">
+
+                        <ImageView
+                            android:id="@+id/image2"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+
+                            android:layout_width="@dimen/_15sdp"
+                            android:layout_height="@dimen/_15sdp"
+                            android:layout_alignParentTop="true"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginEnd="@dimen/_2sdp"
+                            android:background="@drawable/baseline_cancel_24"
+                            android:visibility="invisible" />
+
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:id="@+id/rl3"
+                        android:layout_width="@dimen/_280sdp"
+                        android:layout_height="@dimen/_300sdp"
+                        android:layout_marginStart="@dimen/_5sdp"
+                        android:layout_toEndOf="@id/rl2"
+                        android:background="@drawable/roundcorner"
+                        android:backgroundTint="@color/gray_600">
+
+                        <ImageView
+                            android:id="@+id/image3"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop" />
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:layout_width="@dimen/_15sdp"
+                            android:layout_height="@dimen/_15sdp"
+                            android:layout_alignParentTop="true"
+                            android:layout_alignParentEnd="true"
+                            android:layout_marginTop="@dimen/_2sdp"
+                            android:layout_marginEnd="@dimen/_2sdp"
+                            android:background="@drawable/baseline_cancel_24"
+                            android:visibility="invisible" />
+
+                    </RelativeLayout>
+
+                </RelativeLayout>
+
+            </HorizontalScrollView>
+
+            <!-- Back Button -->
+            <ImageView
+                android:id="@+id/backButton"
+                android:layout_width="@dimen/_31sdp"
+                android:layout_height="@dimen/_31sdp"
+                android:layout_alignParentStart="true"
+                android:layout_margin="@dimen/_12sdp"
+                android:background="@drawable/circlecorner"
+                android:backgroundTint="@color/primaryDark"
+                android:contentDescription="Back"
+                android:elevation="10dp"
+                android:padding="@dimen/_6sdp"
+                android:src="@drawable/baseline_arrow_back_24nav"
+                app:tint="@color/white" />
+
+            <!-- Share Button -->
+            <!--            <ImageView-->
+            <!--                android:id="@+id/shareButton"-->
+            <!--                android:layout_width="@dimen/_31sdp"-->
+            <!--                android:layout_height="@dimen/_31sdp"-->
+            <!--                android:layout_alignParentEnd="true"-->
+            <!--                android:layout_marginTop="@dimen/_12sdp"-->
+            <!--                android:layout_marginEnd="@dimen/_12sdp"-->
+            <!--                android:background="@drawable/circlecorner"-->
+            <!--                android:backgroundTint="@color/white"-->
+            <!--                android:contentDescription="Share"-->
+            <!--                android:elevation="10dp"-->
+            <!--                android:padding="@dimen/_6sdp"-->
+            <!--                android:src="@drawable/baseline_share_24"-->
+            <!--                app:tint="@color/primaryDark" />-->
+
+            <!-- Carousel Indicators -->
+            <LinearLayout
+                android:id="@+id/carouselIndicators"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/scroll_image_preview"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_6sdp"
+                android:orientation="horizontal">
+                <!-- Add circles for indicators here -->
+            </LinearLayout>
+
+            <!-- Property Title -->
+            <TextView
+                android:id="@+id/room_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/carouselIndicators"
+                android:layout_alignStart="@id/scroll_image_preview"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="Wash Basin"
+                android:textColor="@color/black"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium" />
+
+            <TextView
+                android:visibility="gone"
+                android:id="@+id/student_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/carouselIndicators"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_alignParentEnd="true"
+                android:text="Kalpak Patil"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+
+            <!-- Location -->
+            <TextView
+                android:id="@+id/room_location"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/room_name"
+                android:layout_alignStart="@id/room_name"
+                android:layout_marginTop="4dp"
+                android:text="Matunga West, Mumbai"
+                android:textColor="#666666"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif"
+                android:drawablePadding="6dp" />
+
+            <!-- Delete Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/delete"
+                android:layout_alignParentRight="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/room_location"
+                android:layout_marginTop="12dp"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:text="Resolved"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingHorizontal="20dp"
+                android:paddingVertical="10dp"
+                android:backgroundTint="#C74040"
+                android:textColor="@color/white"
+                android:elevation="4dp" />
+
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

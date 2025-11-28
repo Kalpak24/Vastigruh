@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?><!--    1SDP=1.3DP-->
+<!--    1DP≈0.769SDP-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    tools:context=".LoginActivity">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-332dp"
+        android:src="@drawable/bg_login4" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="-880dp"
+        android:background="@drawable/waves">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_255sdp"
+            android:background="@color/transparent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:text="Welcome Back"
+                android:textColor="@color/primaryDark"
+                android:textSize="40dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_1sdp"
+                android:fontFamily="sans-serif-black"
+                android:gravity="center"
+                android:text="Enter your credential to login"
+                android:textColor="@color/primaryLight"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+            <!--    <com.google.android.flexbox.FlexboxLayout-->
+            <!--        xmlns:android="http://schemas.android.com/apk/res/android"-->
+            <!--        xmlns:app="http://schemas.android.com/apk/res-auto"-->
+            <!--        android:layout_width="@dimen/_300sdp"-->
+            <!--        android:layout_height="wrap_content"-->
+            <!--        app:justifyContent="space_evenly"-->
+            <!--        android:layout_gravity="center"-->
+            <!--        android:layout_marginTop="@dimen/_20sdp">-->
+
+            <!--        <Button-->
+            <!--            android:id="@+id/login_student_btn"-->
+            <!--            android:layout_width="wrap_content"-->
+            <!--            android:layout_height="@dimen/_40sdp"-->
+            <!--            android:text="Login as Student"-->
+            <!--            android:textColor="@color/white"-->
+            <!--            android:fontFamily="sans-serif-condensed-medium"-->
+            <!--            android:textSize="@dimen/_12sdp"-->
+            <!--            android:backgroundTint="@color/purple"/>-->
+
+            <!--        <Button-->
+            <!--            android:id="@+id/login_admin_btn"-->
+            <!--            android:layout_width="wrap_content"-->
+            <!--            android:layout_height="@dimen/_40sdp"-->
+            <!--            android:text="Login as Admin"-->
+            <!--            android:fontFamily="sans-serif-condensed-medium"-->
+            <!--            android:textSize="@dimen/_12sdp"-->
+            <!--            android:textColor="@color/purple"-->
+            <!--            android:backgroundTint="@color/lightpurple"/>-->
+
+            <!--    </com.google.android.flexbox.FlexboxLayout>-->
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_16sdp"
+                android:background="@drawable/bg_button_group">
+
+                <RadioGroup
+                    xmlns:android="http://schemas.android.com/apk/res/android"
+                    android:id="@+id/radio_group"
+                    android:layout_width="@dimen/_292sdp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/radio_button_group"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="1dp">
+
+                    <!-- Student Button -->
+                    <androidx.appcompat.widget.AppCompatRadioButton
+                        android:id="@+id/rb_student"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/radio_button_selector"
+                        android:button="@null"
+                        android:checked="true"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:text="Student"
+                        android:textColor="@drawable/text_selector" />
+
+                    <!-- Admin Button -->
+                    <androidx.appcompat.widget.AppCompatRadioButton
+                        android:id="@+id/rb_admin"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/radio_button_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:text="Admin"
+                        android:textColor="@drawable/text_selector" />
+
+                    <!-- Mentor Button -->
+                    <androidx.appcompat.widget.AppCompatRadioButton
+                        android:id="@+id/rb_mentor"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:background="@drawable/radio_button_selector"
+                        android:button="@null"
+                        android:gravity="center"
+                        android:padding="8dp"
+                        android:text="Mentor"
+                        android:textColor="@drawable/text_selector" />
+
+                </RadioGroup>
+
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/fragment_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+</LinearLayout>
